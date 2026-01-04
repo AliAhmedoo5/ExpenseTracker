@@ -1,55 +1,43 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: none → 1.0.0
+- List of modified principles:
+  - [PRINCIPLE_1_NAME] → I. User-Centric Authentication
+  - [PRINCIPLE_2_NAME] → II. Persistent and Reliable Data Storage
+  - [PRINCIPLE_3_NAME] → III. Intelligent and Intuitive User Experience
+  - [PRINCIPLE_4_NAME] → IV. Test-First (NON-NEGOTIABLE)
+  - [PRINCIPLE_5_NAME] → V. Clear Versioning
+- Added sections: None
+- Removed sections: [PRINCIPLE_6_NAME], [SECTION_2_NAME], [SECTION_3_NAME]
+- Templates requiring updates (✅ updated / ⚠ pending):
+  - ⚠ .specify/templates/plan-template.md
+  - ⚠ .specify/templates/spec-template.md
+  - ⚠ .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+# Expense Tracker Constitution
+<!-- This document outlines the core principles and standards for the Expense Tracker project. -->
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. User-Centric Authentication
+The system must provide secure and intuitive user authentication. This includes user registration (signup) and login functionalities to ensure that all user data is private and accessible only by the owner.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Persistent and Reliable Data Storage
+All user-related data, especially financial entries, must be stored reliably in a persistent database. The data architecture should prioritize integrity, scalability, and ease of access.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Intelligent and Intuitive User Experience
+The user interface should be clean, intuitive, and provide immediate value. When a user adds an expense, the system will automatically assign a relevant emoji to the entry, making it easy to categorize and visualize spending at a glance.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Test-First (NON-NEGOTIABLE)
+TDD is mandatory: Tests are written before implementation. The Red-Green-Refactor cycle is strictly enforced to ensure code quality and correctness.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
-
-### [PRINCIPLE_6_NAME]
-
-
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Clear Versioning
+The project will follow semantic versioning (MAJOR.MINOR.PATCH) for all releases. This ensures predictability and clear communication of changes.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+<!-- This constitution supersedes all other practices. Amendments require documentation, approval, and a migration plan. -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All contributions must align with these principles. Code reviews will explicitly check for compliance. Any deviation must be justified and documented in an Architectural Decision Record (ADR).
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-04 | **Last Amended**: 2026-01-04

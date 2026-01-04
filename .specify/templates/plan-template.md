@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **I. User-Centric Authentication**: Does the plan include secure user registration and login?
+- [ ] **II. Persistent and Reliable Data Storage**: Is data persistence handled in a reliable database?
+- [ ] **III. Intelligent and Intuitive User Experience**: Does the plan account for a clean UI and the emoji categorization feature?
+- [ ] **IV. Test-First (NON-NEGOTIABLE)**: Are tests planned to be written before the implementation?
+- [ ] **V. Clear Versioning**: Is semantic versioning being followed?
 
 ## Project Structure
 

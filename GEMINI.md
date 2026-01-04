@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.10+ + Streamlit, google-generativeai, pandas, pytest (001-expense-tracker-mvp)
+- SQLite (001-expense-tracker-mvp)
+
+## Recent Changes
+- 001-expense-tracker-mvp: Added Python 3.10+ + Streamlit, google-generativeai, pandas, pytest
